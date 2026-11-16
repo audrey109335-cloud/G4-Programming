@@ -2,7 +2,7 @@
 Filename: conditional_calculator.py
 Author: <Francisco, Audrey>
 Created: <09/25/2026>
-Instuctor: Burgess
+Instructor: Burgess
 """
 print("Welcome to the Four-Function Calculator!")
 print("This program will take two whole numbers and calculate one of the four basic arithmetic operations,\n"
