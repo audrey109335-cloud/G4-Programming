@@ -6,7 +6,7 @@ Instructor: Burgess
 """
 
 def n_fibonacci():
-    # Write your code here
+    Enter a non-negative whole number
 
 
 # You should not need to change any code below this point
@@ -15,7 +15,8 @@ def main():
     running = "y"
     while running == "y":
         n_fibonacci()
-        running = input("Print another sequence? (y/N)\n").lower()
+        running = inpu
+        j t("Print another sequence? (y/N)\n").lower()
     print("Thank you for using this standard Fibonacci sequence printer!")
 
 if __name__ == "__main__":
