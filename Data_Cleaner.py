@@ -16,3 +16,6 @@ for i in range(len(raw_data)):
         numbers.append(float(raw_data[i]))
     elif type(raw_data[i]) == str:
         strings.append(raw_data[i])
+print("Booleans:", booleans)
+print("Numbers:", numbers)
+print("Strings:", strings)
